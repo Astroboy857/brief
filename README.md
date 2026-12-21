@@ -4,6 +4,13 @@ An iPhone news app built for people who've stopped reading the news because it w
 
 **Status:** in development, preparing for App Store release. The source code is private for now; this page covers what the app does and how it works.
 
+<table>
+<tr><td><img src="screenshots/today.png" width="250" alt="Today's dose"></td><td><img src="screenshots/story.png" width="250" alt="A story in three sentences"></td><td><img src="screenshots/action.png" width="250" alt="Today's action"></td></tr>
+<tr><td align="center"><sub>Today's dose</sub></td><td align="center"><sub>A story in three sentences</sub></td><td align="center"><sub>Today's action</sub></td></tr>
+</table>
+
+<sub>Captured in the iOS Simulator using the app's built-in sample stories. The events shown are not real.</sub>
+
 ## The problem
 
 News apps are built to keep you scrolling. Many people respond by avoiding the news altogether, then feel uninformed and powerless. Brief is the opposite of an endless feed: a fixed amount of news, a clear finish line, and a way to do something about it.
